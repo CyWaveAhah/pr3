@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Coffee - Кофейня с душой</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header" id="header">
+        <div class="logo">Aroma Coffee</div>
+        <div class="menu">
+            <div class="menu-item" data-section="home">Главная</div>
+            <div class="menu-item" data-section="about">О нас</div>
+            <div class="menu-item" data-section="menu">Меню</div>
+            <div class="menu-item" data-section="contact">Контакты</div>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Настоящий кофе с любовью</h1>
+            <p class="hero-subtitle">Каждая чашка - это история, которую мы создаем специально для вас</p>
+            <div class="hero-buttons">
+                <div class="btn btn-primary" id="order-btn">Заказать онлайн</div>
+                <div class="btn btn-secondary" data-section="menu">Посмотреть меню</div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="coffee-cup"></div>
+        </div>
+    </div>
+
+    <div class="section about-section" id="about">
+        <h2 class="section-title">Наша история</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="image-frame"></div>
+            </div>
+            <div class="about-text">
+                <h3>Кофейня с 2015 года</h3>
+                <p>Мы открылись в 2015 году с одной целью - создать место, где каждый сможет насладиться идеальной чашкой кофе в уютной атмосфере.</p>
+                <p>Наши бариста проходят специальное обучение и знают все секреты приготовления идеального кофе.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-coffee"></i>
+                        <div class="feature-title">Свежие зерна</div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-heart"></i>
+                        <div class="feature-title">С любовью</div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-award"></i>
+                        <div class="feature-title">Высшее качество</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section menu-section" id="menu">
+        <h2 class="section-title">Наше меню</h2>
+        <div class="menu-categories">
+            <div class="category-btn active" data-category="coffee">Кофе</div>
+            <div class="category-btn" data-category="tea">Чай</div>
+            <div class="category-btn" data-category="desserts">Десерты</div>
+        </div>
+        <div class="menu-items">
+            <div class="menu-item-card" data-category="coffee">
+                <div class="menu-item-image coffee-1"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Эспрессо</div>
+                    <div class="menu-item-description">Классический крепкий кофе</div>
+                    <div class="menu-item-price">180 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="coffee">
+                <div class="menu-item-image coffee-2"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Капучино</div>
+                    <div class="menu-item-description">С нежной молочной пенкой</div>
+                    <div class="menu-item-price">240 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="coffee">
+                <div class="menu-item-image coffee-3"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Латте</div>
+                    <div class="menu-item-description">С мягким вкусом и рисунком</div>
+                    <div class="menu-item-price">260 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="tea">
+                <div class="menu-item-image tea-1"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Зеленый чай</div>
+                    <div class="menu-item-description">Свежий и ароматный</div>
+                    <div class="menu-item-price">200 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="tea">
+                <div class="menu-item-image tea-2"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Черный чай</div>
+                    <div class="menu-item-description">Крепкий и насыщенный</div>
+                    <div class="menu-item-price">200 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="tea">
+                <div class="menu-item-image tea-3"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Травяной чай</div>
+                    <div class="menu-item-description">Успокаивающий сбор</div>
+                    <div class="menu-item-price">220 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="desserts">
+                <div class="menu-item-image dessert-1"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Тирамису</div>
+                    <div class="menu-item-description">Классический итальянский десерт</div>
+                    <div class="menu-item-price">320 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="desserts">
+                <div class="menu-item-image dessert-2"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Чизкейк</div>
+                    <div class="menu-item-description">Нежный Нью-Йоркский</div>
+                    <div class="menu-item-price">280 ₽</div>
+                </div>
+            </div>
+            <div class="menu-item-card" data-category="desserts">
+                <div class="menu-item-image dessert-3"></div>
+                <div class="menu-item-content">
+                    <div class="menu-item-title">Макаруны</div>
+                    <div class="menu-item-description">Ассорти из 5 штук</div>
+                    <div class="menu-item-price">350 ₽</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section contact-section" id="contact">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Приходите к нам</h3>
+                <div class="contact-detail">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="contact-text">ул. Кофейная, 15, Москва</div>
+                </div>
+                <div class="contact-detail">
+                    <i class="fas fa-phone"></i>
+                    <div class="contact-text">+7 (495) 123-45-67</div>
+                </div>
+                <div class="contact-detail">
+                    <i class="fas fa-clock"></i>
+                    <div class="contact-text">Пн-Пт: 8:00-22:00<br>Сб-Вс: 9:00-23:00</div>
+                </div>
+                <div class="social-icons">
+                    <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                    <div class="social-icon"><i class="fab fa-vk"></i></div>
+                    <div class="social-icon"><i class="fab fa-telegram"></i></div>
+                </div>
+            </div>
+            <div class="contact-map">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <div>Карта расположения кофейни</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">Aroma Coffee</div>
+            <div class="footer-text">© 2023 Aroma Coffee. Все права защищены.</div>
+            <div class="footer-text">Сайт создан в учебных целях</div>
+        </div>
+    </div>
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="mobile-menu-item" data-section="home">Главная</div>
+        <div class="mobile-menu-item" data-section="about">О нас</div>
+        <div class="mobile-menu-item" data-section="menu">Меню</div>
+        <div class="mobile-menu-item" data-section="contact">Контакты</div>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <div class="modal-title">Онлайн заказ</div>
+                <div class="modal-close">&times;</div>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <div class="form-label">Ваше имя</div>
+                    <input type="text" id="name" placeholder="Введите ваше имя">
+                </div>
+                <div class="form-group">
+                    <div class="form-label">Телефон</div>
+                    <input type="tel" id="phone" placeholder="Введите ваш телефон">
+                </div>
+                <div class="form-group">
+                    <div class="form-label">Выберите напиток</div>
+                    <select id="drink">
+                        <option value="espresso">Эспрессо</option>
+                        <option value="cappuccino">Капучино</option>
+                        <option value="latte">Латте</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <div class="btn btn-primary" id="submit-order">Заказать</div>
+                </div>
+                <div class="order-success" id="order-success">Спасибо за заказ! Мы свяжемся с вами в ближайшее время.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-to-top" id="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
